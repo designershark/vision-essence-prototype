@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request access | Vision Essence</title>
+  <meta name="description" content="Request access to AMD Education resources for eye care professionals.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="js/app-mode.js"></script>
+  <link rel="stylesheet" href="css/vendor/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="ve-container site-header__inner">
+      <input type="checkbox" id="menu-state" class="menu-state visually-hidden">
+      <a class="site-header__logo" href="index.html">
+        <img src="assets/img/logo.svg" width="113" height="44" alt="Vision Essence">
+      </a>
+
+      <p class="locale site-header__locale">
+        <img class="locale__flag" src="assets/img/flag-canada.png" width="24" height="14" alt="">
+        <span>Canada</span>
+        <span class="locale__langs">
+          <span class="locale__lang--active">EN</span>
+          <span aria-hidden="true">/</span>
+          <span class="locale__lang--muted">FR</span>
+        </span>
+      </p>
+
+      <nav class="site-header__nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a>Products</a></li>
+          <li><a>Learn</a></li>
+          <li><a>Where to buy</a></li>
+          <li><a>Check my product</a></li>
+          <li><a>For professionals</a></li>
+        </ul>
+      </nav>
+
+      <a class="phone site-header__phone">
+        <img class="phone__icon" src="assets/icons/phone.svg" width="24" height="24" alt="">
+        <span>1-833-834-3937</span>
+      </a>
+
+      <a class="btn-ve btn-ve--primary site-header__cta">Where to buy</a>
+
+      <label class="menu-toggle site-header__menu" for="menu-state">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="visually-hidden">Menu</span>
+      </label>
+    </div>
+  </header>
+
+  <main>
+
+    <nav class="ve-container breadcrumbs" aria-label="Breadcrumb">
+      <ol class="breadcrumbs__list">
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">AMD Education</li>
+      </ol>
+    </nav>
+
+    <section class="login" aria-labelledby="reg-title">
+      <div class="ve-container">
+        <div class="wizard" id="wizard">
+
+          <!-- Header for steps 1-2 -->
+          <div class="wizard__head" id="head-form">
+            <p class="login-card__eyebrow">For eye care professionals</p>
+            <h1 class="wizard__title" id="reg-title" tabindex="-1">Request access</h1>
+            <p class="wizard__sub">to trusted AMD professional resources</p>
+            <p class="wizard__aside">Already have an account? <a href="login.html">Log in</a></p>
+            <div class="meter" role="progressbar" aria-valuemin="1" aria-valuemax="2" aria-valuenow="1" aria-label="Request progress, step 1 of 2">
+              <span class="meter__seg is-on"></span><span class="meter__seg"></span>
+            </div>
+          </div>
+
+          <!-- Header for step 3 (request sent) -->
+          <div class="wizard__head wizard__done" id="head-done" hidden>
+            <p class="login-card__eyebrow">For eye care professionals</p>
+            <h1 class="wizard__title" id="done-title" tabindex="-1">Request sent</h1>
+            <p>We will email you once your access to trusted AMD professional resources is ready.</p>
+          </div>
+
+          <div class="wizard__actions" id="done-actions" hidden>
+            <a class="btn-ve btn-ve--primary" id="back-home" href="index.html">Back to Home</a>
+          </div>
+
+          <!-- Step 1 -->
+          <form class="wizard__step" data-step="1" novalidate>
+            <h2 class="wizard__step-title">You</h2>
+            <div class="form-grid form-grid--2">
+        <div class="field" data-field>
+          <label class="field__label" for="first-name">First name</label>
+          <div class="field__control">
+            <input class="field__input" id="first-name" name="first-name" type="text" placeholder="" autocomplete="given-name" aria-describedby="first-name-error">
+          </div>
+          <p class="field__error" id="first-name-error" role="alert" hidden></p>
+        </div>        <div class="field" data-field>
+          <label class="field__label" for="last-name">Last name</label>
+          <div class="field__control">
+            <input class="field__input" id="last-name" name="last-name" type="text" placeholder="" autocomplete="family-name" aria-describedby="last-name-error">
+          </div>
+          <p class="field__error" id="last-name-error" role="alert" hidden></p>
+        </div>
+            </div>
+            <div class="form-grid form-grid--2">
+        <div class="field" data-field>
+          <label class="field__label" for="role">Role</label>
+          <div class="field__control combo" data-combo data-options="Optometrist|Ophthalmologist|Optician|Clinic staff|Other" data-required="Select your role.">
+            <input class="field__input" id="role" name="role" type="text" role="combobox" aria-expanded="false" aria-controls="role-list" aria-autocomplete="list" autocomplete="off" placeholder="Select your role" aria-describedby="role-error">
+            <button type="button" class="combo__btn" tabindex="-1" aria-label="Show options"><img src="assets/icons/chevron-down.svg" width="24" height="24" alt=""></button>
+            <ul class="combo__list" id="role-list" role="listbox" aria-label="Role" hidden></ul>
+          </div>
+          <p class="field__error" id="role-error" role="alert" hidden></p>
+        </div>
+        <div class="field" data-field>
+          <label class="field__label" for="language">Preferred language</label>
+          <div class="field__control combo" data-combo data-options="English|French" data-required="Select a language.">
+            <input class="field__input" id="language" name="language" type="text" role="combobox" aria-expanded="false" aria-controls="language-list" aria-autocomplete="list" autocomplete="off" placeholder="Select a language" value="English" aria-describedby="language-error">
+            <button type="button" class="combo__btn" tabindex="-1" aria-label="Show options"><img src="assets/icons/chevron-down.svg" width="24" height="24" alt=""></button>
+            <ul class="combo__list" id="language-list" role="listbox" aria-label="Preferred language" hidden></ul>
+          </div>
+          <p class="field__error" id="language-error" role="alert" hidden></p>
+        </div>
+            </div>
+            <div class="form-grid form-grid--2">
+        <div class="field" data-field>
+          <label class="field__label" for="email">Email</label>
+          <div class="field__control">
+            <input class="field__input" id="email" name="email" type="email" placeholder="doctorname@mail.com" autocomplete="email" aria-describedby="email-error">
+          </div>
+          <p class="field__hint field__hint--inset">We will send a confirmation link here. You will also use it to log in.</p>
+          <p class="field__error" id="email-error" role="alert" hidden></p>
+        </div>
+              <div class="field" data-field>
+                <label class="field__label" for="phone">Phone (optional)</label>
+                <div class="field__control field__control--phone">
+                  <span class="phone-select" aria-label="Country code +1, Canada">
+                    <img class="phone-select__flag" src="assets/img/flag-canada.png" width="24" height="16" alt="">
+                    <span>+1</span>
+                    <span class="phone-select__caret" aria-hidden="true">&#9662;</span>
+                  </span>
+                  <span class="phone-divider" aria-hidden="true"></span>
+                  <input class="field__input" id="phone" name="phone" type="tel" inputmode="tel" placeholder="(555) 123-4567" autocomplete="tel-national" aria-describedby="phone-error">
+                </div>
+                <p class="field__error" id="phone-error" role="alert" hidden></p>
+              </div>
+            </div>
+            <div class="wizard__actions">
+              <button type="submit" class="btn-ve btn-ve--primary">Next</button>
+            </div>
+          </form>
+
+          <!-- Step 2 -->
+          <form class="wizard__step" data-step="2" novalidate hidden>
+            <h2 class="wizard__step-title">Your practice</h2>
+        <div class="field" data-field>
+          <label class="field__label" for="clinic">Practice or clinic name</label>
+          <div class="field__control combo" data-combo data-options="Clinic 1|Clinic 2|Clinic 3|Clinic 4|Clinic 5" data-required="Choose your clinic.">
+            <input class="field__input" id="clinic" name="clinic" type="text" role="combobox" aria-expanded="false" aria-controls="clinic-list" aria-autocomplete="list" autocomplete="off" placeholder="Search for your clinic" aria-describedby="clinic-error">
+            <button type="button" class="combo__btn" tabindex="-1" aria-label="Show options"><img src="assets/icons/chevron-down.svg" width="24" height="24" alt=""></button>
+            <ul class="combo__list" id="clinic-list" role="listbox" aria-label="Practice or clinic name" hidden></ul>
+          </div>
+          <p class="field__error" id="clinic-error" role="alert" hidden></p>
+        </div>
+            <p class="field__hint" style="margin-top:-0.75rem">Can&rsquo;t find your clinic? <a class="link-strong">Contact us to register</a></p>
+        <div class="field" data-field>
+          <label class="field__label" for="country">Country</label>
+          <div class="field__control combo" data-combo data-options="Canada|USA" data-required="Select a country.">
+            <input class="field__input" id="country" name="country" type="text" role="combobox" aria-expanded="false" aria-controls="country-list" aria-autocomplete="list" autocomplete="off" placeholder="Select a country" value="Canada" aria-describedby="country-error">
+            <button type="button" class="combo__btn" tabindex="-1" aria-label="Show options"><img src="assets/icons/chevron-down.svg" width="24" height="24" alt=""></button>
+            <ul class="combo__list" id="country-list" role="listbox" aria-label="Country" hidden></ul>
+          </div>
+          <p class="field__error" id="country-error" role="alert" hidden></p>
+        </div>
+        <div class="field" data-field>
+          <label class="field__label" for="street">Street address</label>
+          <div class="field__control combo" data-combo data-options="123 Main Street|45 King Street West|78 Queen Avenue|900 Oak Boulevard" data-required="Choose your street address.">
+            <input class="field__input" id="street" name="street" type="text" role="combobox" aria-expanded="false" aria-controls="street-list" aria-autocomplete="list" autocomplete="off" placeholder="Start typing your street address" aria-describedby="street-error">
+            <button type="button" class="combo__btn" tabindex="-1" aria-label="Show options"><img src="assets/icons/chevron-down.svg" width="24" height="24" alt=""></button>
+            <ul class="combo__list" id="street-list" role="listbox" aria-label="Street address" hidden></ul>
+          </div>
+          <p class="field__error" id="street-error" role="alert" hidden></p>
+        </div>
+        <div class="field" data-field>
+          <label class="field__label" for="unit">Unit or suite (optional)</label>
+          <div class="field__control">
+            <input class="field__input" id="unit" name="unit" type="text" placeholder="e.g. Suite 204" autocomplete="address-line2" aria-describedby="unit-error">
+          </div>
+          <p class="field__error" id="unit-error" role="alert" hidden></p>
+        </div>
+            <div class="form-grid form-grid--2">
+        <div class="field" data-field>
+          <label class="field__label" for="city">City</label>
+          <div class="field__control combo" data-combo data-options="Toronto|Montréal|Vancouver|Calgary" data-required="Select your city.">
+            <input class="field__input" id="city" name="city" type="text" role="combobox" aria-expanded="false" aria-controls="city-list" aria-autocomplete="list" autocomplete="off" placeholder="Select" aria-describedby="city-error">
+            <button type="button" class="combo__btn" tabindex="-1" aria-label="Show options"><img src="assets/icons/chevron-down.svg" width="24" height="24" alt=""></button>
+            <ul class="combo__list" id="city-list" role="listbox" aria-label="City" hidden></ul>
+          </div>
+          <p class="field__error" id="city-error" role="alert" hidden></p>
+        </div>
+        <div class="field" data-field>
+          <label class="field__label" for="region">Province or state</label>
+          <div class="field__control combo" data-combo data-options="Ontario|Quebec|British Columbia|Alberta" data-required="Select your province or state.">
+            <input class="field__input" id="region" name="region" type="text" role="combobox" aria-expanded="false" aria-controls="region-list" aria-autocomplete="list" autocomplete="off" placeholder="Select" aria-describedby="region-error">
+            <button type="button" class="combo__btn" tabindex="-1" aria-label="Show options"><img src="assets/icons/chevron-down.svg" width="24" height="24" alt=""></button>
+            <ul class="combo__list" id="region-list" role="listbox" aria-label="Province or state" hidden></ul>
+          </div>
+          <p class="field__error" id="region-error" role="alert" hidden></p>
+        </div>
+            </div>
+            <div class="form-grid form-grid--2">
+        <div class="field" data-field>
+          <label class="field__label" for="postal">Postal code</label>
+          <div class="field__control">
+            <input class="field__input" id="postal" name="postal" type="text" placeholder="Ex: A1A 1A1" autocomplete="postal-code" aria-describedby="postal-error">
+          </div>
+          <p class="field__error" id="postal-error" role="alert" hidden></p>
+        </div>
+            </div>
+        <div class="field" data-field>
+          <label class="field__label" for="vedw">VEDW customer number (optional)</label>
+          <div class="field__control">
+            <input class="field__input" id="vedw" name="vedw" type="text" placeholder="" autocomplete="off" aria-describedby="vedw-error">
+          </div>
+          <p class="field__hint">Find it on your VisionEssence invoice or order confirmation.</p>
+          <p class="field__error" id="vedw-error" role="alert" hidden></p>
+        </div>
+            <div class="check-field" data-field>
+              <label class="check">
+                <input type="checkbox" id="terms" name="terms" aria-describedby="terms-error">
+                <span>I agree to the Terms and the Privacy policy</span>
+              </label>
+              <p class="field__error" id="terms-error" role="alert" hidden></p>
+            </div>
+            <label class="check">
+              <input type="checkbox" id="updates" name="updates">
+              <span>VisionEssence may notify me about training updates (optional)</span>
+            </label>
+
+            <div class="wizard__actions">
+              <button type="submit" class="btn-ve btn-ve--primary">Send request</button>
+              <button type="button" class="btn-ve btn-ve--outline btn-ve--link" data-prev>Previous step</button>
+            </div>
+            <p class="wizard__note">We will email you a confirmation link once your access is approved. This usually takes up to 24 hours.</p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="ve-container">
+      <div class="row site-footer__cols">
+        <div class="col-12 col-md-6 col-xl-3">
+          <img class="site-footer__logo" src="assets/img/logo-footer.png" width="245" height="96" alt="Vision Essence">
+          <p class="site-footer__tagline">Professionally dispensed personalized ocular nutrition.</p>
+        </div>
+
+        <nav class="col-12 col-md-6 col-xl-3" aria-label="Products">
+          <h2 class="site-footer__heading">Products</h2>
+          <ul class="site-footer__list">
+            <li><a>Vision Essence Early Defence</a></li>
+            <li><a>Vision Essence CAREDS Low-Zinc</a></li>
+            <li><a>Vision Essence Zinc-Free CAREDS</a></li>
+          </ul>
+        </nav>
+
+        <nav class="col-12 col-md-6 col-xl-3" aria-label="Company and conditions">
+          <h2 class="site-footer__heading">Company &amp; conditions</h2>
+          <ul class="site-footer__list">
+            <li><a>About Us</a><span class="sep" aria-hidden="true">·</span><a>News</a><span class="sep" aria-hidden="true">·</span><a>Research</a></li>
+            <li><a>AMD</a><span class="sep" aria-hidden="true">·</span><a>Diabetic Eye Disease</a></li>
+          </ul>
+        </nav>
+
+        <nav class="col-12 col-md-6 col-xl-3" aria-label="Support">
+          <h2 class="site-footer__heading">Support</h2>
+          <ul class="site-footer__list">
+            <li><a>1-833-834-3937</a></li>
+            <li><a>FAQs</a><span class="sep" aria-hidden="true">·</span><a>Contact us</a><span class="sep" aria-hidden="true">·</span><a>Privacy</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="site-footer__legal">
+        <p>© 2026 Vision Essence, Inc.</p>
+        <p>High-Contrast Accessible Light Edition</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  /* Registration wizard: 3 steps + confirmation. Everything is client-side (prototype). */
+  (function () {
+    var $ = function (s, r) { return (r || document).querySelector(s); };
+    var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+    var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+    /* ---------- errors ---------- */
+    function setError(wrapper, input, message) {
+      var err = $('.field__error', wrapper);
+      wrapper.classList.toggle('field--error', !!message);
+      err.textContent = message || '';
+      err.hidden = !message;
+      if (message) input.setAttribute('aria-invalid', 'true'); else input.removeAttribute('aria-invalid');
+    }
+
+    /* A field = wrapper + test(). After the first error it is re-checked as the user types. */
+    function makeField(wrapper, test, checkOnBlur) {
+      var input = $('input', wrapper);
+      var f = { wrapper: wrapper, input: input, touched: false };
+      f.run = function () { var m = test(); setError(wrapper, input, m); return m; };
+      f.validate = function () { f.touched = true; return f.run(); };
+      input.addEventListener(input.type === 'checkbox' ? 'change' : 'input', function () { if (f.touched) f.run(); });
+      if (checkOnBlur) input.addEventListener('blur', function () { if (input.value) { f.touched = true; f.run(); } });
+      return f;
+    }
+
+    /* ---------- combobox (type to filter, must pick an option) ---------- */
+    var CHEV_DOWN = 'assets/icons/chevron-down.svg', CHEV_UP = 'assets/icons/icon-less.svg';
+
+    function initCombo(root) {
+      var input = $('input', root), btn = $('.combo__btn', root), icon = $('img', btn), list = $('.combo__list', root);
+      var api = { options: (root.dataset.options || '').split('|').filter(Boolean), items: [], active: -1, committed: input.value, onChange: null, onBlur: null };
+      root.combo = api;
+
+      function isOpen() { return !list.hidden; }
+      function match(t) {
+        var low = t.toLowerCase();
+        return api.options.filter(function (o) { return o.toLowerCase() === low; })[0] || '';
+      }
+      function setActive(i) {
+        api.active = i;
+        $$('.combo__option', list).forEach(function (li, k) {
+          li.setAttribute('aria-selected', k === i ? 'true' : 'false');
+          if (k === i) { input.setAttribute('aria-activedescendant', li.id); li.scrollIntoView({ block: 'nearest' }); }
+        });
+      }
+      function render(q) {
+        var query = (q || '').toLowerCase();
+        list.textContent = '';
+        api.items = api.options.filter(function (o) { return !query || o.toLowerCase().indexOf(query) !== -1; });
+        if (!api.items.length) {
+          var empty = document.createElement('li');
+          empty.className = 'combo__empty';
+          empty.textContent = 'No matches for \u201C' + q + '\u201D. Check the spelling or clear the field to see all options.';
+          list.appendChild(empty);
+          api.active = -1;
+          return;
+        }
+        api.items.forEach(function (o, i) {
+          var li = document.createElement('li');
+          li.className = 'combo__option';
+          li.setAttribute('role', 'option');
+          li.id = input.id + '-opt-' + i;
+          var at = query ? o.toLowerCase().indexOf(query) : -1;
+          if (at > -1) {
+            var b = document.createElement('b');
+            b.textContent = o.substr(at, query.length);
+            li.appendChild(document.createTextNode(o.slice(0, at)));
+            li.appendChild(b);
+            li.appendChild(document.createTextNode(o.slice(at + query.length)));
+          } else { li.textContent = o; }
+          li.addEventListener('mousedown', function (e) { e.preventDefault(); });
+          li.addEventListener('click', function () { choose(o); });
+          list.appendChild(li);
+        });
+        var sel = !query ? api.items.indexOf(api.committed) : -1;
+        setActive(sel > -1 ? sel : 0);
+      }
+      function open(q) { render(q); list.hidden = false; input.setAttribute('aria-expanded', 'true'); icon.src = CHEV_UP; }
+      function close() { list.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); icon.src = CHEV_DOWN; }
+      function choose(o) {
+        input.value = o;
+        api.committed = o;
+        close();
+        if (api.onChange) api.onChange(o);
+      }
+
+      api.validate = function () {
+        var t = input.value.trim();
+        if (!t) return root.dataset.required || '';
+        return match(t) ? '' : 'Choose an option from the list.';
+      };
+      api.value = function () { return api.committed; };
+      api.setOptions = function (arr) { api.options = arr; api.committed = ''; input.value = ''; close(); };
+
+      input.addEventListener('focus', function () { open(''); });
+      input.addEventListener('click', function () { if (!isOpen()) open(''); });
+      input.addEventListener('input', function () { open(input.value); });
+      input.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowDown') { e.preventDefault(); if (!isOpen()) open(''); else setActive(Math.min(api.items.length - 1, api.active + 1)); }
+        else if (e.key === 'ArrowUp') { e.preventDefault(); if (isOpen()) setActive(Math.max(0, api.active - 1)); }
+        else if (e.key === 'Enter') { if (isOpen() && api.active > -1) { e.preventDefault(); choose(api.items[api.active]); } }
+        else if (e.key === 'Escape') { if (isOpen()) { e.preventDefault(); close(); input.value = api.committed; } }
+      });
+      btn.addEventListener('mousedown', function (e) { e.preventDefault(); });
+      btn.addEventListener('click', function () {
+        if (isOpen()) { close(); return; }
+        input.focus();
+        if (!isOpen()) open('');
+      });
+      root.addEventListener('focusout', function () {
+        setTimeout(function () {
+          if (root.contains(document.activeElement)) return;
+          close();
+          var t = input.value.trim();
+          if (!t) { api.committed = ''; }
+          else { var m = match(t); if (m) { input.value = m; api.committed = m; } }
+          if (api.onBlur) api.onBlur();
+        }, 0);
+      });
+    }
+
+    function comboField(id) {
+      var wrapper = $('#' + id).closest('[data-field]');
+      var root = $('.combo', wrapper);
+      initCombo(root);
+      var f = makeField(wrapper, function () { return root.combo.validate(); });
+      root.combo.onChange = function () { if (f.touched) f.run(); };
+      root.combo.onBlur = function () { if (f.input.value) { f.touched = true; f.run(); } };
+      f.combo = root.combo;
+      return f;
+    }
+    function textField(id, test, checkOnBlur) {
+      var el = $('#' + id);
+      return makeField(el.closest('[data-field]'), function () { return test(el.value); }, checkOnBlur);
+    }
+    var required = function (msg) { return function (v) { return v.trim() ? '' : msg; }; };
+
+    /* ---------- step 1 ---------- */
+    var phone = $('#phone');
+    function phoneDigits() {
+      var d = phone.value.replace(/\D/g, '');
+      if (d.length > 10 && d.charAt(0) === '1') d = d.slice(1);
+      return d.slice(0, 10);
+    }
+    phone.addEventListener('input', function () {
+      var d = phoneDigits();
+      phone.value = d.length <= 3 ? d : d.length <= 6 ? '(' + d.slice(0, 3) + ') ' + d.slice(3) : '(' + d.slice(0, 3) + ') ' + d.slice(3, 6) + '-' + d.slice(6);
+    });
+
+    var step1 = [
+      textField('first-name', required('Enter your first name.')),
+      textField('last-name', required('Enter your last name.')),
+      comboField('role'),
+      comboField('language'),
+      textField('email', function (v) {
+        if (!v.trim()) return 'Enter your email address.';
+        return EMAIL_RE.test(v.trim()) ? '' : 'Enter a valid email address, for example name@clinic.com.';
+      }, true),
+      textField('phone', function () {
+        return (!phone.value.trim() || phoneDigits().length === 10) ? '' : 'Enter a valid phone number for Canada (+1).';
+      }, true)
+    ];
+
+    /* ---------- step 2 ---------- */
+    var PLACES = {
+      Canada: { cities: 'Toronto|Montr\u00E9al|Vancouver|Calgary', regions: 'Ontario|Quebec|British Columbia|Alberta', postal: 'Ex: A1A 1A1', re: /^[A-Za-z]\d[A-Za-z][ -]?\d[A-Za-z]\d$/, example: 'A1A 1A1' },
+      USA: { cities: 'New York|Los Angeles|Houston|Chicago', regions: 'New York|California|Texas|Illinois', postal: 'Ex: 12345', re: /^\d{5}(-\d{4})?$/, example: '12345' }
+    };
+    var fClinic = comboField('clinic');
+    var fCountry = comboField('country');
+    var fStreet = comboField('street');
+    var fCity = comboField('city');
+    var fRegion = comboField('region');
+    var postal = $('#postal');
+    var place = PLACES.Canada, lastCountry = 'Canada';
+    var fPostal = textField('postal', function (v) {
+      if (!v.trim()) return 'Enter your postal code.';
+      return place.re.test(v.trim()) ? '' : 'Enter a valid postal code, for example ' + place.example + '.';
+    });
+
+    function applyCountry(initial) {
+      var c = fCountry.combo.value();
+      if (!PLACES[c] || (c === lastCountry && !initial)) return;
+      lastCountry = c;
+      place = PLACES[c];
+      fCity.combo.setOptions(place.cities.split('|'));
+      fRegion.combo.setOptions(place.regions.split('|'));
+      setError(fCity.wrapper, fCity.input, '');
+      setError(fRegion.wrapper, fRegion.input, '');
+      fCity.touched = fRegion.touched = false;
+      postal.placeholder = place.postal;
+      if (fPostal.touched) fPostal.run();
+    }
+    fCountry.combo.onChange = function () { if (fCountry.touched) fCountry.run(); applyCountry(false); };
+    fCity.combo.options = PLACES.Canada.cities.split('|');
+    fRegion.combo.options = PLACES.Canada.regions.split('|');
+
+    var step2 = [fClinic, fCountry, fStreet, fCity, fRegion, fPostal];
+
+    /* ---------- terms (step 2) ---------- */
+    var fTerms = makeField($('#terms').closest('[data-field]'), function () {
+      return $('#terms').checked ? '' : 'Agree to the Terms and the Privacy policy to continue.';
+    });
+    step2.push(fTerms);
+
+    /* ---------- navigation ---------- */
+    var wizard = $('#wizard');
+    var forms = $$('form.wizard__step');
+    var headForm = $('#head-form'), headDone = $('#head-done');
+    var meter = $('.meter'), segs = $$('.meter__seg');
+    var current = 1;
+
+    function go(n) {
+      current = n;
+      forms.forEach(function (f, i) { f.hidden = (i + 1) !== n; });
+      headForm.hidden = n === 3;
+      headDone.hidden = n !== 3;
+      var shown = Math.min(n, 2);
+      segs.forEach(function (s, i) { s.classList.toggle('is-on', i < shown); });
+      meter.setAttribute('aria-valuenow', shown);
+      meter.setAttribute('aria-label', 'Request progress, step ' + shown + ' of 2');
+      wizard.scrollIntoView({ block: 'start' });
+      (n === 3 ? $('#done-title') : $('#reg-title')).focus({ preventScroll: true });
+      $('#done-actions').hidden = n !== 3;
+    }
+
+    function bind(index, fields, next) {
+      forms[index].addEventListener('submit', function (e) {
+        e.preventDefault();
+        var first = null;
+        fields.forEach(function (f) { var m = f.validate(); if (m && !first) first = f.input; });
+        if (first) { first.focus(); return; }
+        go(next);
+      });
+    }
+    bind(0, step1, 2);
+    bind(1, step2, 3);
+
+    $$('[data-prev]').forEach(function (b) { b.addEventListener('click', function () { go(current - 1); }); });
+
+    /* "Back to Home": the app start screen inside the phone frame, the website home otherwise */
+    $('#back-home').setAttribute('href', window.name === 've-app' ? 'app-start.html' : 'index.html');
+
+    applyCountry(true);
+  })();
+  </script>
+</body>
+</html>

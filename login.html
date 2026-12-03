@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | Vision Essence</title>
+  <meta name="description" content="Log in to AMD Education resources for eye care professionals.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="js/app-mode.js"></script>
+  <link rel="stylesheet" href="css/vendor/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="ve-container site-header__inner">
+      <input type="checkbox" id="menu-state" class="menu-state visually-hidden">
+      <a class="site-header__logo" href="index.html">
+        <img src="assets/img/logo.svg" width="113" height="44" alt="Vision Essence">
+      </a>
+
+      <p class="locale site-header__locale">
+        <img class="locale__flag" src="assets/img/flag-canada.png" width="24" height="14" alt="">
+        <span>Canada</span>
+        <span class="locale__langs">
+          <span class="locale__lang--active">EN</span>
+          <span aria-hidden="true">/</span>
+          <span class="locale__lang--muted">FR</span>
+        </span>
+      </p>
+
+      <nav class="site-header__nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a>Products</a></li>
+          <li><a>Learn</a></li>
+          <li><a>Where to buy</a></li>
+          <li><a>Check my product</a></li>
+          <li><a>For professionals</a></li>
+        </ul>
+      </nav>
+
+      <a class="phone site-header__phone">
+        <img class="phone__icon" src="assets/icons/phone.svg" width="24" height="24" alt="">
+        <span>1-833-834-3937</span>
+      </a>
+
+      <a class="btn-ve btn-ve--primary site-header__cta">Where to buy</a>
+
+      <label class="menu-toggle site-header__menu" for="menu-state">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="visually-hidden">Menu</span>
+      </label>
+    </div>
+  </header>
+
+  <main>
+
+    <nav class="ve-container breadcrumbs" aria-label="Breadcrumb">
+      <ol class="breadcrumbs__list">
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">AMD Education</li>
+      </ol>
+    </nav>
+
+    <section class="login" aria-labelledby="login-title">
+      <div class="ve-container">
+        <form class="login-card" action="#" novalidate>
+          <div class="login-card__head">
+            <p class="login-card__eyebrow">For eye care professionals</p>
+            <h1 class="login-card__title" id="login-title">Log in</h1>
+            <p class="login-card__sub">to AMD Education resources</p>
+            <p class="login-card__alt"><span>No account yet?</span> <a href="register.html">Request access</a></p>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="email">Email</label>
+            <div class="field__control field__control--icon">
+              <img class="field__icon" src="assets/icons/icon-mail.svg" width="20" height="20" alt="">
+              <input class="field__input" id="email" name="email" type="email" placeholder="name@clinic.com" autocomplete="email" aria-describedby="email-error">
+            </div>
+            <p class="field__error" id="email-error" role="alert" hidden></p>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="password">Password</label>
+            <div class="field__control field__control--icon">
+              <img class="field__icon" src="assets/icons/icon-lock.svg" width="20" height="20" alt="">
+              <input class="field__input" id="password" name="password" type="password" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" autocomplete="current-password" aria-describedby="password-error">
+              <button type="button" class="field__toggle" aria-pressed="false" aria-label="Show password" data-toggle-password>
+                <img src="assets/icons/icon-eye.svg" width="24" height="24" alt="">
+              </button>
+            </div>
+            <p class="field__error" id="password-error" role="alert" hidden></p>
+          </div>
+
+          <a class="login-card__forgot">Forgot password?</a>
+
+          <button type="submit" class="btn-ve btn-ve--primary btn-ve--block">Log in</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="ve-container">
+      <div class="row site-footer__cols">
+        <div class="col-12 col-md-6 col-xl-3">
+          <img class="site-footer__logo" src="assets/img/logo-footer.png" width="245" height="96" alt="Vision Essence">
+          <p class="site-footer__tagline">Professionally dispensed personalized ocular nutrition.</p>
+        </div>
+
+        <nav class="col-12 col-md-6 col-xl-3" aria-label="Products">
+          <h2 class="site-footer__heading">Products</h2>
+          <ul class="site-footer__list">
+            <li><a>Vision Essence Early Defence</a></li>
+            <li><a>Vision Essence CAREDS Low-Zinc</a></li>
+            <li><a>Vision Essence Zinc-Free CAREDS</a></li>
+          </ul>
+        </nav>
+
+        <nav class="col-12 col-md-6 col-xl-3" aria-label="Company and conditions">
+          <h2 class="site-footer__heading">Company &amp; conditions</h2>
+          <ul class="site-footer__list">
+            <li><a>About Us</a><span class="sep" aria-hidden="true">·</span><a>News</a><span class="sep" aria-hidden="true">·</span><a>Research</a></li>
+            <li><a>AMD</a><span class="sep" aria-hidden="true">·</span><a>Diabetic Eye Disease</a></li>
+          </ul>
+        </nav>
+
+        <nav class="col-12 col-md-6 col-xl-3" aria-label="Support">
+          <h2 class="site-footer__heading">Support</h2>
+          <ul class="site-footer__list">
+            <li><a>1-833-834-3937</a></li>
+            <li><a>FAQs</a><span class="sep" aria-hidden="true">·</span><a>Contact us</a><span class="sep" aria-hidden="true">·</span><a>Privacy</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="site-footer__legal">
+        <p>© 2026 Vision Essence, Inc.</p>
+        <p>High-Contrast Accessible Light Edition</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  /* Password field: the eye button shows / hides the password (it never hides again on blur). */
+  (function () {
+    var btn = document.querySelector('[data-toggle-password]');
+    if (!btn) return;
+    var input = document.getElementById('password');
+    var icon = btn.querySelector('img');
+    btn.addEventListener('click', function () {
+      var show = input.type === 'password';
+      input.type = show ? 'text' : 'password';
+      btn.setAttribute('aria-pressed', show ? 'true' : 'false');
+      btn.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+      icon.setAttribute('src', show ? 'assets/icons/icon-eye-off.svg' : 'assets/icons/icon-eye.svg');
+    });
+  })();
+
+  /* Login form validation: empty fields and a malformed email show an error on "Log in".
+     After the first error a field is re-checked as the user types, and the error clears once it is valid. */
+  (function () {
+    var form = document.querySelector('.login-card');
+    var email = document.getElementById('email');
+    var password = document.getElementById('password');
+    var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+    var checks = [
+      { input: email, error: document.getElementById('email-error'), test: function (v) {
+          if (!v.trim()) return 'Enter your email address.';
+          if (!EMAIL_RE.test(v.trim())) return 'Enter a valid email address, for example name@clinic.com.';
+          return '';
+      } },
+      { input: password, error: document.getElementById('password-error'), test: function (v) {
+          return v ? '' : 'Enter your password.';
+      } }
+    ];
+
+    function show(check, message) {
+      var field = check.input.closest('.field');
+      check.error.textContent = message;
+      check.error.hidden = !message;
+      field.classList.toggle('field--error', !!message);
+      if (message) check.input.setAttribute('aria-invalid', 'true');
+      else check.input.removeAttribute('aria-invalid');
+    }
+
+    checks.forEach(function (check) {
+      check.touched = false;
+      check.input.addEventListener('input', function () {
+        if (check.touched) show(check, check.test(check.input.value));
+      });
+      check.input.addEventListener('blur', function () {
+        /* a half-typed email is flagged when the user leaves the field; an untouched empty field is not */
+        if (check.input.value) { check.touched = true; show(check, check.test(check.input.value)); }
+      });
+    });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var firstInvalid = null;
+      checks.forEach(function (check) {
+        check.touched = true;
+        var message = check.test(check.input.value);
+        show(check, message);
+        if (message && !firstInvalid) firstInvalid = check.input;
+      });
+      if (firstInvalid) { firstInvalid.focus(); return; }
+      try { sessionStorage.setItem('veEmail', email.value.trim()); } catch (err) {}
+      window.location.href = 'training.html';
+    });
+  })();
+  </script></body>
+</html>

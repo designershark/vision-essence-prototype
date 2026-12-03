@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vision Essence | Personalized ocular nutrition to support eye health</title>
+  <meta name="description" content="Professionally dispensed, personalized ocular nutrition. Triple-carotenoid formulas tailored to condition, stage and genetics.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 grid only (no reboot, no components) -->
+  <link rel="stylesheet" href="css/vendor/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- ===================================================================
+       Header
+       =================================================================== -->
+  <header class="site-header">
+    <div class="ve-container site-header__inner">
+      <input type="checkbox" id="menu-state" class="menu-state visually-hidden">
+      <a class="site-header__logo" href="index.html">
+        <img src="assets/img/logo.svg" width="113" height="44" alt="Vision Essence">
+      </a>
+
+      <p class="locale site-header__locale">
+        <img class="locale__flag" src="assets/img/flag-canada.png" width="24" height="14" alt="">
+        <span>Canada</span>
+        <span class="locale__langs">
+          <span class="locale__lang--active">EN</span>
+          <span aria-hidden="true">/</span>
+          <span class="locale__lang--muted">FR</span>
+        </span>
+      </p>
+
+      <nav class="site-header__nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a>Why Vision Essence?</a></li>
+          <li><a>About us</a></li>
+          <li><a>News</a></li>
+          <li><a>FAQs</a></li>
+          <li><a>Contact us</a></li>
+        </ul>
+      </nav>
+
+      <a class="phone site-header__phone">
+        <img class="phone__icon" src="assets/icons/phone.svg" width="24" height="24" alt="">
+        <span>1-833-834-3937</span>
+      </a>
+
+      <a class="btn-ve btn-ve--primary site-header__cta">Where to buy</a>
+
+      <label class="menu-toggle site-header__menu" for="menu-state">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="visually-hidden">Menu</span>
+      </label>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================================================================
+         Hero
+         =================================================================== -->
+    <section class="ve-container hero" aria-labelledby="hero-title">
+      <div class="hero__intro">
+        <div class="row hero__row align-items-end">
+          <div class="col-12 col-xl-8">
+            <p class="hero__badge">Professionally dispensed</p>
+            <h1 class="hero__title" id="hero-title">Personalized ocular nutrition to support Eye&nbsp;Health</h1>
+          </div>
+          <div class="col-12 col-xl-4 mt-4 mt-xl-0">
+            <div class="hero__aside">
+              <p class="hero__lead">The right triple-carotenoid formula at the right time—tailored to condition, stage, and genetics.</p>
+              <a class="link-cta" href="#solutions">
+                <span class="link-cta__label">Examine clinical formulas</span>
+                <img class="link-cta__icon" src="assets/icons/arrow-down.svg" width="24" height="24" alt="">
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-visual__frame">
+          <img class="hero-visual__photo"
+               src="assets/img/hero-portrait.png" width="1672" height="941"
+               alt="Close-up of a woman in her early fifties with clear blue eyes, with an eye-scan overlay"
+               decoding="async" fetchpriority="high">
+        </div>
+        <div class="hero-card">
+          <div class="hero-card__media">
+            <img src="assets/img/hero-products.png" width="1200" height="970"
+                 alt="Vision Essence CAREDS Low-Zinc, Early Defence and Zinc-Free CAREDS bottles">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Aside: check product · education · clinic locator
+         =================================================================== -->
+    <aside class="ve-container section--flush-top" aria-label="Check your product, resources and clinics" style="margin-top: var(--section-y)">
+      <div class="utility" data-variant="a">
+
+        <section class="utility__block utility__verify" aria-labelledby="verify-title">
+          <div class="utility__verify-inner">
+            <div class="verify__intro">
+              <div class="icon-title">
+                <img class="icon-title__icon" src="assets/icons/verified-user.svg" width="48" height="48" alt="">
+                <h2 class="h-card" id="verify-title">Check your product</h2>
+              </div>
+              <p class="verify__desc">Enter the lot number and expiry date from your bottle to see its details and test reports. <button type="button" class="link-inline" popovertarget="lot-help">Where do I find this?</button></p>
+            </div>
+
+            <form class="verify-form" action="check-result.html" method="get">
+              <div class="row g-3 align-items-end">
+                <div class="col-12 col-sm-6 col-md-4">
+                  <div class="field">
+                    <label class="field__label" for="lot-number">Lot number</label>
+                    <div class="field__control">
+                      <input class="field__input" id="lot-number" name="lot" type="text" placeholder="Example: 24A1234" autocomplete="off" required>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4">
+                  <div class="field">
+                    <label class="field__label" for="expiry-date">Expiry date</label>
+                    <div class="field__control field__control--date" data-monthpick>
+                      <input class="field__input" id="expiry-date" name="expiry" type="text" inputmode="numeric" placeholder="MM / YYYY" autocomplete="off" maxlength="9" pattern="(0[1-9]|1[0-2]) / [0-9]{4}" title="Use MM / YYYY, for example 08 / 2027" required>
+                      <button type="button" class="monthpick__btn" aria-label="Choose month and year" aria-haspopup="dialog" aria-expanded="false" hidden>
+                        <img src="assets/icons/calendar.svg" width="24" height="24" alt="">
+                      </button>
+                      <div class="monthpick__panel" role="dialog" aria-label="Choose expiry month and year" hidden>
+                        <div class="monthpick__head">
+                          <button type="button" class="monthpick__nav monthpick__back" aria-label="Back to months" hidden>&lsaquo;</button>
+                          <span class="monthpick__title" aria-live="polite">Select month</span>
+                          <span class="monthpick__pager" hidden>
+                            <button type="button" class="monthpick__nav monthpick__prev" aria-label="Previous years">&lsaquo;</button>
+                            <button type="button" class="monthpick__nav monthpick__next" aria-label="Next years">&rsaquo;</button>
+                          </span>
+                        </div>
+                        <div class="monthpick__grid"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-4">
+                  <button type="submit" class="btn-ve btn-ve--primary btn-ve--block">Check product</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <div class="utility__resources">
+          <div class="row g-0">
+            <section class="col-12 col-md-6 resource" aria-labelledby="edu-title">
+              <div class="icon-title">
+                <img class="icon-title__icon" src="assets/icons/menu-book.svg" width="48" height="48" alt="">
+                <h2 class="h-card" id="edu-title">AMD Education</h2>
+              </div>
+              <div class="resource__body">
+                <p class="resource__text">Trusted professional resources</p>
+                <a class="btn-ve btn-ve--outline btn-ve--link" href="login.html">
+                  <span>Explore</span>
+                  <img class="btn-ve__icon" src="assets/icons/arrow-up-right.svg" width="24" height="24" alt="">
+                </a>
+              </div>
+            </section>
+
+            <section class="col-12 col-md-6 resource" aria-labelledby="clinic-title">
+              <div class="icon-title">
+                <img class="icon-title__icon" src="assets/icons/pin-drop.svg" width="48" height="48" alt="">
+                <h2 class="h-card" id="clinic-title">Find a Clinic Near You</h2>
+              </div>
+              <div class="resource__body">
+                <p class="resource__text">Find a dispensing optometrist</p>
+                <a class="btn-ve btn-ve--outline btn-ve--link">
+                  <span>Find a clinic</span>
+                  <img class="btn-ve__icon" src="assets/icons/arrow-up-right.svg" width="24" height="24" alt="">
+                </a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Option 2: mobile app promo -->
+      <div class="promo" data-variant="b" hidden>
+        <div class="promo__intro">
+          <p class="promo__label"><img src="assets/icons/mobile.svg" width="24" height="24" alt=""><span>Mobile app alternative</span></p>
+          <h2 class="promo__title">Vision Essence Mobile App for Clinicians &amp; Patients</h2>
+        </div>
+        <div class="promo__list">
+          <p class="promo__item"><img src="assets/icons/menu-book-sm.svg" width="24" height="24" alt=""><span><b>Doctors</b>: Trusted AMD education resources and clinical literature.</span></p>
+          <p class="promo__item"><img src="assets/icons/verified-user-sm.svg" width="24" height="24" alt=""><span><b>Patients</b>: Fast check by lot number and expiry date to verify product authenticity.</span></p>
+        </div>
+        <div class="promo__badges">
+          <a class="store-badge" href="app.html" aria-label="Download on the App Store"><img src="assets/img/badge-app-store.svg" width="100" height="25" alt=""></a>
+          <a class="store-badge" href="app.html" aria-label="Get it on Google Play"><img src="assets/img/badge-google-play.svg" width="116" height="27" alt=""></a>
+        </div>
+      </div>    </aside>
+
+    <!-- ===================================================================
+         Statement
+         =================================================================== -->
+    <section class="ve-container statement" aria-labelledby="statement-title">
+      <p class="eyebrow">Vision Essence helps support <span class="eyebrow__tail">healthy eyesight</span></p>
+      <h2 class="h-display statement__text" id="statement-title">The eyes are responsible for 80% of our perception of the world, and many are concerned by how natural ageing processes impact sight and independence.</h2>
+      <a class="btn-ve btn-ve--outline">Where to buy</a>
+    </section>
+
+    <!-- ===================================================================
+         Solutions
+         =================================================================== -->
+    <section class="ve-container section solutions" id="solutions" aria-labelledby="solutions-title">
+      <div class="section-head">
+        <p class="eyebrow">Our solutions</p>
+        <h2 class="h-section" id="solutions-title">Specialized formulas to help keep eyes healthy</h2>
+      </div>
+
+      <div class="row solutions__list">
+        <div class="col-12 col-xl-4">
+          <article class="product-card">
+            <div class="product-card__body">
+              <div class="product-card__media product-card__media--tight">
+                <img src="assets/img/product-early-defence.png" width="360" height="360" alt="Early Defence bottle" loading="lazy">
+              </div>
+              <div class="product-card__head">
+                <p class="product-card__label">01 · Preventive</p>
+                <h3 class="h-card">Early Defence</h3>
+              </div>
+              <p>Triple-carotenoid formula helps improve macular pigment density and reduce the risk of developing cataracts.</p>
+              <p>For those concerned about the effects of aging on their eyes.</p>
+              <p>Provides antioxidants for the maintenance of eye health in conditions associated with sunlight damage.</p>
+            </div>
+            <a class="btn-ve btn-ve--outline btn-ve--block product-card__btn">Learn more</a>
+          </article>
+        </div>
+
+        <div class="col-12 col-xl-4">
+          <article class="product-card">
+            <div class="product-card__body">
+              <div class="product-card__media">
+                <img src="assets/img/product-zinc-free-careds.png" width="430" height="430" alt="Zinc-Free CAREDS pack" loading="lazy">
+              </div>
+              <div class="product-card__head">
+                <p class="product-card__label">02 · 0mg zinc</p>
+                <h3 class="h-card">Zinc-Free CAREDS</h3>
+              </div>
+              <p>Triple-carotenoid formula with antioxidants helps improve macular pigment density.</p>
+              <p>For those sensitive to high-dose zinc supplements.</p>
+              <p>Helps maintain eyesight in conditions associated with sunlight damage and reduce cataract risk.</p>
+            </div>
+            <a class="btn-ve btn-ve--outline btn-ve--block product-card__btn">Learn more</a>
+          </article>
+        </div>
+
+        <div class="col-12 col-xl-4">
+          <article class="product-card">
+            <div class="product-card__body">
+              <div class="product-card__media">
+                <img src="assets/img/product-careds-low-zinc.png" width="428" height="430" alt="CAREDS Low-Zinc pack" loading="lazy">
+              </div>
+              <div class="product-card__head">
+                <p class="product-card__label">03 · 25mg zinc</p>
+                <h3 class="h-card">CAREDS Low-Zinc</h3>
+              </div>
+              <p>Triple-carotenoid formula with antioxidants and 25mg zinc helps improve macular pigment density.</p>
+              <p>For those advised to take an ocular nutrition product containing zinc.</p>
+              <p>Helps maintain eyesight in conditions associated with sunlight damage and reduce cataract risk.</p>
+            </div>
+            <a class="btn-ve btn-ve--outline btn-ve--block product-card__btn">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Zinc advisory
+         =================================================================== -->
+    <section class="band zinc" aria-labelledby="zinc-title">
+      <div class="ve-container">
+        <div class="row zinc__row">
+          <div class="col-12 col-xl-4">
+            <div class="element-card" aria-label="Periodic table entry: Zinc, atomic number 30, atomic weight 65.39">
+              <span class="element-card__number">30</span>
+              <span class="element-card__symbol">Zn</span>
+              <span class="element-card__name">Zinc</span>
+              <span class="element-card__weight">65.39</span>
+              <img class="element-card__warning" src="assets/icons/zinc-warning.svg" width="73.469" height="66.8069" alt="Warning">
+            </div>
+            <p class="zinc__refs">Reference: Kaufman, 2020; Vavvas, 2018; Seddon, 2016; Awh, 2014; AREDS, 2001</p>
+          </div>
+
+          <div class="col-12 col-xl-8">
+            <div class="section-head">
+              <p class="eyebrow">Clinical zinc advisory</p>
+              <h2 class="h-block" id="zinc-title">Zinc: good for some eyes, harmful to others.</h2>
+            </div>
+
+            <div class="row zinc__details">
+              <div class="col-12 col-md-6">
+                <div class="criteria">
+                  <h3 class="h-card">Avoid high-dose zinc if:</h3>
+                  <ul class="criteria__list">
+                    <li>you have early stage age-related macular degeneration (AMD)</li>
+                    <li>you've not undertaken AMD genetic testing</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <div class="zinc__copy">
+                  <p>Common drug store "eye vitamins" contain mega-doses of zinc, known to accelerate AMD through the early stages for those with a common genetic profile—about 1 in 6 individuals. Your eye care professional will help you choose the right ocular nutrition formula.</p>
+                  <a class="btn-ve btn-ve--primary">Why Vision Essence?</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Product benefits
+         =================================================================== -->
+    <section class="ve-container section section--spacious benefits" aria-label="Product benefits">
+      <div class="row benefits__row">
+
+        <div class="col-12 col-md-6 col-xl">
+          <div class="benefits__group">
+            <article class="benefit">
+              <div class="icon-title">
+                <img class="icon-title__icon" src="assets/icons/benefit-science.svg" width="48" height="48" alt="">
+                <h3 class="h-card benefit__title">Science-driven</h3>
+              </div>
+              <p class="benefit__text">Formulas developed from peer-reviewed, published studies.</p>
+            </article>
+            <article class="benefit">
+              <div class="icon-title">
+                <img class="icon-title__icon" src="assets/icons/benefit-eye.svg" width="48" height="43.6365" alt="">
+                <h3 class="h-card benefit__title">Professionally dispensed</h3>
+              </div>
+              <p class="benefit__text">Health Canada licensed formulas dispensed by experts who understand your specific needs.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="col-12 col-xl-auto order-first order-xl-0 benefits__figure">
+          <img src="assets/img/product-early-defence.png" width="360" height="360" alt="Early Defence bottle" loading="lazy">
+        </div>
+
+        <div class="col-12 col-md-6 col-xl">
+          <div class="benefits__group">
+            <article class="benefit">
+              <div class="icon-title">
+                <img class="icon-title__icon" src="assets/icons/benefit-leaf.svg" width="48" height="45.8702" alt="">
+                <h3 class="h-card benefit__title">Clean-label</h3>
+              </div>
+              <p class="benefit__text">No undesirable ingredients like animal byproduct gelatin or synthetic surfactants.</p>
+            </article>
+            <article class="benefit">
+              <div class="icon-title">
+                <img class="icon-title__icon" src="assets/icons/benefit-target.svg" width="48" height="47.9986" alt="">
+                <h3 class="h-card benefit__title">Targeted formulas</h3>
+              </div>
+              <p class="benefit__text">Ocular nutrition tailored to individual condition, stage and genetics.</p>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Testimonials
+         =================================================================== -->
+    <section class="ve-container section--spacious-bottom" aria-label="Testimonials">
+      <div class="testimonials">
+        <figure class="testimonial">
+          <p class="testimonial__label testimonial__label--pro">Professional endorsement</p>
+          <blockquote class="testimonial__quote" style="margin:0">
+            <p>“I recommend Early Defence to all my patients who have a family history of AMD or patients who have diabetes. You have the potential to give your patients the gift of vision and a better quality of life...”</p>
+          </blockquote>
+          <figcaption class="testimonial__who">
+            <p class="testimonial__name">Dr. Vi Tu Banh</p>
+            <p class="testimonial__role">Optometrist</p>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial">
+          <p class="testimonial__label">Patient</p>
+          <blockquote class="testimonial__quote" style="margin:0">
+            <p>“I have been taking the Vision Essence Early Defence vitamins since 2019 and my last two yearly checkups have shown that my vision has stayed completely stable.”</p>
+          </blockquote>
+          <figcaption class="testimonial__who">
+            <p class="testimonial__name">Maureen A.</p>
+            <p class="testimonial__role">Uses Early Defence</p>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial">
+          <p class="testimonial__label">Patient</p>
+          <blockquote class="testimonial__quote" style="margin:0">
+            <p>“I have been taking Early Defence capsules since January... I have great clarity, contrast and 'colour tone'.”</p>
+          </blockquote>
+          <figcaption class="testimonial__who">
+            <p class="testimonial__name">Rick B.</p>
+            <p class="testimonial__role">Uses Early Defence</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         FAQ
+         =================================================================== -->
+    <section class="band faq" aria-labelledby="faq-title">
+      <div class="ve-container">
+        <div class="row faq__row">
+          <div class="col-12 col-xl-4">
+            <p class="eyebrow">Professionals' FAQ</p>
+            <h2 class="h-block" id="faq-title">Answers to frequently asked questions</h2>
+          </div>
+
+          <div class="col-12 col-xl-8">
+            <div class="faq__list">
+              <details class="faq__item" open>
+                <summary class="faq__summary">
+                  <span class="h-card">Why use Early Defence vs Drug Store Eye Vitamins</span>
+                  <img class="faq__icon" src="assets/icons/chevron-faq.svg" width="24" height="24" alt="">
+                </summary>
+                <p class="faq__answer">The National Eye Institute (NEI) and AAO Preferred Practice Pattern Guidelines advise against common drug-store formulations in certain circumstances. AREDS Report #8 indicated potential harm from zinc use (Chew, 2001). Only the VitaRisk genetic test identifies people who may wish to avoid mega-dose zinc (Kaufman, 2020; Vavvas, 2018; Seddon, 2016; Awh, 2014, 2013).</p>
+              </details>
+
+              <details class="faq__item">
+                <summary class="faq__summary">
+                  <span class="h-card">Who should avoid drug store vitamins with mega-dose zinc?</span>
+                  <img class="faq__icon" src="assets/icons/chevron-faq.svg" width="24" height="24" alt="">
+                </summary>
+                <p class="faq__answer">People with healthy eyes should not take drug store eye vitamins with a mega-dose of zinc. Your eye care professional can help you determine the best ocular nutrition product for you.</p>
+              </details>
+
+              <details class="faq__item">
+                <summary class="faq__summary">
+                  <span class="h-card">Who should take a Zinc-Free or Low-Zinc formulas?</span>
+                  <img class="faq__icon" src="assets/icons/chevron-faq.svg" width="24" height="24" alt="">
+                </summary>
+                <p class="faq__answer">For those with aging eyes, a simple cheek swab genetic test is the only way to avoid the potential harm from consuming commonly advised mega-dose zinc supplements (Kaufman, 2020; Vavvas, 2018; Seddon, 2016; Awh, 2014, 2013).</p>
+              </details>
+
+              <details class="faq__item">
+                <summary class="faq__summary">
+                  <span class="h-card">Why is meso-zeaxanthin important in the Vision Essence formulas?</span>
+                  <img class="faq__icon" src="assets/icons/chevron-faq.svg" width="24" height="24" alt="">
+                </summary>
+                <p class="faq__answer">Meso-zeaxanthin is the central carotenoid that makes up macular pigment. Lutein and zeaxanthin can be obtained from a healthy diet, but meso-zeaxanthin is scarce in commonly consumed foods. Early Defence is a good source of this important carotenoid (Ma, 2016).</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Next step
+         =================================================================== -->
+    <section class="ve-container section next-step" aria-label="Next steps">
+      <div class="row next-step__row">
+        <div class="col-12 col-lg-6">
+          <div class="step-card step-card--primary">
+            <div class="step-card__body">
+              <p class="eyebrow">Where to buy</p>
+              <h2 class="h-card">Find a clinic near you dispensing Vision Essence products</h2>
+              <p class="text-lead">Start with the formula right for you.</p>
+            </div>
+            <a class="btn-ve btn-ve--primary">Where to buy</a>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6">
+          <div class="step-card step-card--tint">
+            <div class="step-card__body">
+              <p class="eyebrow">Get in touch</p>
+              <h2 class="h-card">Let us know how we can help</h2>
+              <p class="text-lead">Personal inquiries, product information requests and provider contacts will be directed to the appropriate office.</p>
+            </div>
+            <a class="btn-ve btn-ve--primary">Contact us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================
+       Footer
+       =================================================================== -->
+  <footer class="site-footer">
+    <div class="ve-container">
+      <div class="row site-footer__cols">
+        <div class="col-12 col-md-6 col-xl-3">
+          <img class="site-footer__logo" src="assets/img/logo-footer.png" width="245" height="96" alt="Vision Essence">
+          <p class="site-footer__tagline">Professionally dispensed personalized ocular nutrition.</p>
+        </div>
+
+        <nav class="col-12 col-md-6 col-xl-3" aria-label="Products">
+          <h2 class="site-footer__heading">Products</h2>
+          <ul class="site-footer__list">
+            <li><a>Vision Essence Early Defence</a></li>
+            <li><a>Vision Essence CAREDS Low-Zinc</a></li>
+            <li><a>Vision Essence Zinc-Free CAREDS</a></li>
+          </ul>
+        </nav>
+
+        <nav class="col-12 col-md-6 col-xl-3" aria-label="Company and conditions">
+          <h2 class="site-footer__heading">Company &amp; conditions</h2>
+          <ul class="site-footer__list">
+            <li><a>About Us</a><span class="sep" aria-hidden="true">·</span><a>News</a><span class="sep" aria-hidden="true">·</span><a>Research</a></li>
+            <li><a>AMD</a><span class="sep" aria-hidden="true">·</span><a>Diabetic Eye Disease</a></li>
+          </ul>
+        </nav>
+
+        <nav class="col-12 col-md-6 col-xl-3" aria-label="Support">
+          <h2 class="site-footer__heading">Support</h2>
+          <ul class="site-footer__list">
+            <li><a>1-833-834-3937</a></li>
+            <li><a>FAQs</a><span class="sep" aria-hidden="true">·</span><a>Contact us</a><span class="sep" aria-hidden="true">·</span><a>Privacy</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="site-footer__legal">
+        <p>© 2026 Vision Essence, Inc.</p>
+        <p>High-Contrast Accessible Light Edition</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Where to find lot number / expiry date -->
+  <div id="lot-help" class="modal" popover aria-labelledby="lot-help-title">
+    <div class="modal__head">
+      <h2 class="h-card" id="lot-help-title">Where to find your lot number and expiry date</h2>
+      <button type="button" class="modal__close" popovertarget="lot-help" popovertargetaction="hide" aria-label="Close">&times;</button>
+    </div>
+    <figure class="modal__figure">
+      <img src="assets/img/product-early-defence.png" width="360" height="360" alt="Vision Essence bottle with the lot number and expiry date area outlined in red">
+      <span class="modal__mark" aria-hidden="true"></span>
+    </figure>
+    <p>Look at the bottom of the bottle or the lower edge of the label. The lot number is a short code such as 24A1234, and the expiry date is printed as month and year.</p>
+  </div>
+  <!-- Demo control (prototype only) -->
+  <div class="demo-control" role="group" aria-label="Demo: web only or mobile app block">
+    <span class="demo-control__label">Demo:</span>
+    <button type="button" class="demo-control__btn" data-demo-option="a" aria-pressed="true">Web only</button>
+    <button type="button" class="demo-control__btn" data-demo-option="b" aria-pressed="false">Mobile app</button>
+  </div>
+  <script>
+  /* Demo control: choose which version of the aside block is shown (remembered; also ?aside=a|b). */
+  (function () {
+    var KEY = 've-demo-aside';
+    var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-demo-option]'));
+    var variants = Array.prototype.slice.call(document.querySelectorAll('[data-variant]'));
+    function apply(v) {
+      variants.forEach(function (el) { el.hidden = el.getAttribute('data-variant') !== v; });
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-demo-option') === v ? 'true' : 'false'); });
+      try { localStorage.setItem(KEY, v); } catch (e) {}
+    }
+    var fromUrl = new URLSearchParams(window.location.search).get('aside');
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) {}
+    apply(fromUrl === 'a' || fromUrl === 'b' ? fromUrl : (saved === 'b' ? 'b' : 'a'));
+    buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b.getAttribute('data-demo-option')); }); });
+  })();
+  </script>
+<!-- month-picker:start -->
+  <script>
+  /* Expiry date field: type "MM / YYYY" (typed digits replace the placeholder letters)
+     or open the calendar icon: pick a month, the panel switches to years, pick a year. */
+  (function () {
+    var MASK = 'MM / YYYY';
+    var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    var now = new Date();
+    var thisYear = now.getFullYear();
+    var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+
+    document.querySelectorAll('[data-monthpick]').forEach(function (root) {
+      var input = root.querySelector('input');
+      var btn = root.querySelector('.monthpick__btn');
+      var panel = root.querySelector('.monthpick__panel');
+      var title = panel.querySelector('.monthpick__title');
+      var grid = panel.querySelector('.monthpick__grid');
+      var back = panel.querySelector('.monthpick__back');
+      var pager = panel.querySelector('.monthpick__pager');
+      var prev = panel.querySelector('.monthpick__prev');
+      var next = panel.querySelector('.monthpick__next');
+      var step = 'month', pickedMonth = 0, pageStart = thisYear;
+
+      btn.hidden = false;
+
+      /* placeholder letters stay visible and are replaced by the typed digits */
+      var mask = document.createElement('span');
+      var typed = document.createElement('span');
+      var rest = document.createElement('span');
+      mask.className = 'monthpick__mask';
+      mask.setAttribute('aria-hidden', 'true');
+      typed.className = 'monthpick__typed';
+      rest.className = 'monthpick__rest';
+      mask.appendChild(typed);
+      mask.appendChild(rest);
+      input.insertAdjacentElement('afterend', mask);
+      root.classList.add('has-mask');
+
+      function paint() {
+        typed.textContent = input.value;
+        rest.textContent = MASK.slice(input.value.length);
+      }
+
+      function validate() {
+        var s = selected();
+        input.setCustomValidity(s && s.year < thisYear ? 'The year can\u2019t be earlier than ' + thisYear + '.' : '');
+      }
+
+      function setValue(v) {
+        input.value = v;
+        paint();
+        validate();
+      }
+
+      input.addEventListener('input', function () {
+        var d = input.value.replace(/\D/g, '').slice(0, 6);
+        if (d.length === 1 && d > '1') d = '0' + d;
+        if (d.length >= 2) {
+          var m = parseInt(d.slice(0, 2), 10);
+          d = pad(m < 1 ? 1 : m > 12 ? 12 : m) + d.slice(2);
+        }
+        setValue(d.length > 2 ? d.slice(0, 2) + ' / ' + d.slice(2) : d);
+      });
+
+      function selected() {
+        var m = /^(\d{2}) \/ (\d{4})$/.exec(input.value);
+        return m ? { month: +m[1], year: +m[2] } : null;
+      }
+
+      function cell(label, pressed, current, disabled) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'monthpick__cell' + (current ? ' monthpick__cell--now' : '');
+        b.setAttribute('aria-pressed', pressed ? 'true' : 'false');
+        b.disabled = !!disabled;
+        b.textContent = label;
+        grid.appendChild(b);
+        return b;
+      }
+
+      function render() {
+        var sel = selected();
+        grid.textContent = '';
+        if (step === 'month') {
+          title.textContent = 'Select month';
+          back.hidden = true;
+          pager.hidden = true;
+          MONTHS.forEach(function (name, i) {
+            cell(name, sel && sel.month === i + 1, i === now.getMonth()).addEventListener('click', function () {
+              pickedMonth = i + 1;
+              step = 'year';
+              render();
+              focusCell();
+            });
+          });
+        } else {
+          title.textContent = 'Select year \u00b7 ' + MONTHS[pickedMonth - 1];
+          back.hidden = false;
+          pager.hidden = false;
+          prev.disabled = pageStart <= thisYear;      /* no years before the current one */
+          for (var y = pageStart; y < pageStart + 12; y++) {
+            (function (year) {
+              cell(String(year), sel && sel.year === year, year === thisYear, year < thisYear).addEventListener('click', function () {
+                setValue(pad(pickedMonth) + ' / ' + year);
+                close();
+                input.focus();
+              });
+            })(y);
+          }
+        }
+      }
+
+      function focusCell() {
+        var el = grid.querySelector('[aria-pressed="true"]') || grid.querySelector('.monthpick__cell--now:not(:disabled)') || grid.querySelector('.monthpick__cell:not(:disabled)');
+        if (el) el.focus();
+      }
+
+      function open() {
+        var sel = selected();
+        step = 'month';
+        pickedMonth = sel ? sel.month : 0;
+        pageStart = thisYear;
+        if (sel && sel.year >= thisYear) pageStart = thisYear + 12 * Math.floor((sel.year - thisYear) / 12);
+        render();
+        panel.hidden = false;
+        btn.setAttribute('aria-expanded', 'true');
+        focusCell();
+      }
+
+      function close() {
+        panel.hidden = true;
+        btn.setAttribute('aria-expanded', 'false');
+      }
+
+      btn.addEventListener('click', function () { panel.hidden ? open() : close(); });
+      back.addEventListener('click', function () { step = 'month'; render(); focusCell(); });
+      prev.addEventListener('click', function () { pageStart = Math.max(thisYear, pageStart - 12); render(); });
+      next.addEventListener('click', function () { pageStart += 12; render(); });
+      root.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !panel.hidden) { close(); btn.focus(); }
+      });
+      /* composedPath is read at dispatch time, so re-rendering the grid on click doesn't count as an outside click */
+      document.addEventListener('click', function (e) {
+        var path = e.composedPath ? e.composedPath() : [];
+        if (!panel.hidden && path.indexOf(root) === -1) close();
+      });
+
+      paint();
+      validate();
+    });
+  })();
+  </script>
+  <!-- month-picker:end -->
+</body>
+</html>

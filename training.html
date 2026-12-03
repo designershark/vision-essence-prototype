@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Training | Vision Essence</title>
+  <meta name="description" content="AMD Education resources for eye care professionals: videos, PDFs, articles and patient scripts.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="js/app-mode.js"></script>
+  <link rel="stylesheet" href="css/vendor/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/doctor-session.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="ve-container site-header__inner">
+      <input type="checkbox" id="menu-state" class="menu-state visually-hidden">
+      <a class="site-header__logo" href="index.html">
+        <img src="assets/img/logo.svg" width="113" height="44" alt="Vision Essence">
+      </a>
+
+      <p class="locale site-header__locale">
+        <img class="locale__flag" src="assets/img/flag-canada.png" width="24" height="14" alt="">
+        <span>Canada</span>
+        <span class="locale__langs">
+          <span class="locale__lang--active">EN</span>
+          <span aria-hidden="true">/</span>
+          <span class="locale__lang--muted">FR</span>
+        </span>
+      </p>
+
+      <nav class="site-header__nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="training.html" aria-current="page">Training</a></li>
+          <li><a href="check-lot.html">Check a lot</a></li>
+        </ul>
+      </nav>
+
+      <div class="account-menu site-header__phone">
+        <button type="button" class="account-menu__btn" aria-haspopup="true" aria-expanded="false"><span class="account-email">doctorname@mail.com</span> &#9662;</button>
+        <ul class="account-menu__list" hidden><li><button type="button" class="account-menu__item" data-logout>Log out</button></li></ul>
+      </div>
+
+      <label class="menu-toggle site-header__menu" for="menu-state">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="visually-hidden">Menu</span>
+      </label>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="ve-container training-section" aria-labelledby="training-title">
+      <h1 class="training-title" id="training-title">Welcome, Dr. Smith!</h1>
+
+      <div class="training-filters" role="search">
+        <div class="field__control field__control--clear">
+          <input class="field__input" id="training-search" type="search" placeholder="Search training" aria-label="Search training" autocomplete="off">
+          <button type="button" class="field__clear" aria-label="Clear search" hidden>
+            <img src="assets/icons/close.svg" width="24" height="24" alt="">
+          </button>
+        </div>
+        <div class="chips" role="group" aria-label="Filter by format and language">
+          <button type="button" class="chip" aria-pressed="true" data-chip-all>All</button>
+          <button type="button" class="chip" aria-pressed="false">Video</button>
+          <button type="button" class="chip" aria-pressed="false">PDF</button>
+          <button type="button" class="chip" aria-pressed="false">Article</button>
+          <button type="button" class="chip" aria-pressed="false">Script</button>
+          <button type="button" class="chip" aria-pressed="false">EN</button>
+          <button type="button" class="chip" aria-pressed="false">FR</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="training-section training-section--tint" aria-labelledby="new-title">
+      <div class="ve-container">
+        <h2 class="training-h2" id="new-title">What&rsquo;s new</h2>
+        <div class="row news-row">
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="news-card">
+            <p class="news-card__meta">Dec 1, 2026 &middot; Script</p>
+            <h3 class="news-card__title">New: patient script for results visits</h3>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="news-card">
+            <p class="news-card__meta">Nov 24, 2026 &middot; Video</p>
+            <h3 class="news-card__title">New: onboarding video for new staff</h3>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="news-card">
+            <p class="news-card__meta">Nov 12, 2026 &middot; PDF</p>
+            <h3 class="news-card__title">Updated: implementation checklist</h3>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ve-container training-section" aria-labelledby="categories-title">
+      <h2 class="training-h2" id="categories-title">Categories</h2>
+      <div class="row">
+        <div class="col-12 col-md-6 col-xl-4">
+          <article class="topic-card">
+            <div class="topic-card__media topic-card__media--photo"><img src="assets/img/photos/topic-getting-started.jpg" width="640" height="427" alt="" loading="lazy"></div>
+            <p class="topic-card__meta">6 items</p>
+            <h3 class="topic-card__title">Getting started in your practice</h3>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4">
+          <article class="topic-card">
+            <div class="topic-card__media topic-card__media--photo"><img src="assets/img/photos/topic-genetics.jpg" width="640" height="427" alt="" loading="lazy"></div>
+            <p class="topic-card__meta">4 items</p>
+            <h3 class="topic-card__title">Pharmacogenetics basics</h3>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4">
+          <article class="topic-card">
+            <div class="topic-card__media topic-card__media--photo"><img src="assets/img/photos/topic-patients.jpg" width="640" height="427" alt="" loading="lazy"></div>
+            <p class="topic-card__meta">8 items</p>
+            <h3 class="topic-card__title">Talking to patients (scripts)</h3>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4">
+          <article class="topic-card">
+            <div class="topic-card__media topic-card__media--photo"><img src="assets/img/photos/topic-reports.jpg" width="640" height="427" alt="" loading="lazy"></div>
+            <p class="topic-card__meta">5 items</p>
+            <h3 class="topic-card__title">Interpreting reports</h3>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4">
+          <article class="topic-card">
+            <div class="topic-card__media topic-card__media--photo"><img src="assets/img/photos/topic-staff.jpg" width="640" height="427" alt="" loading="lazy"></div>
+            <p class="topic-card__meta">3 items</p>
+            <h3 class="topic-card__title">For clinic staff</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="ve-container">
+      <div class="row site-footer__cols">
+        <div class="col-12 col-md-6 col-xl-3">
+          <img class="site-footer__logo" src="assets/img/logo-footer.png" width="245" height="96" alt="Vision Essence">
+          <p class="site-footer__tagline">Professionally dispensed personalized ocular nutrition.</p>
+        </div>
+
+        <nav class="col-12 col-md-6 col-xl-3" aria-label="Products">
+          <h2 class="site-footer__heading">Products</h2>
+          <ul class="site-footer__list">
+            <li><a>Vision Essence Early Defence</a></li>
+            <li><a>Vision Essence CAREDS Low-Zinc</a></li>
+            <li><a>Vision Essence Zinc-Free CAREDS</a></li>
+          </ul>
+        </nav>
+
+        <nav class="col-12 col-md-6 col-xl-3" aria-label="Company and conditions">
+          <h2 class="site-footer__heading">Company &amp; conditions</h2>
+          <ul class="site-footer__list">
+            <li><a>About Us</a><span class="sep" aria-hidden="true">·</span><a>News</a><span class="sep" aria-hidden="true">·</span><a>Research</a></li>
+            <li><a>AMD</a><span class="sep" aria-hidden="true">·</span><a>Diabetic Eye Disease</a></li>
+          </ul>
+        </nav>
+
+        <nav class="col-12 col-md-6 col-xl-3" aria-label="Support">
+          <h2 class="site-footer__heading">Support</h2>
+          <ul class="site-footer__list">
+            <li><a>1-833-834-3937</a></li>
+            <li><a>FAQs</a><span class="sep" aria-hidden="true">·</span><a>Contact us</a><span class="sep" aria-hidden="true">·</span><a>Privacy</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="site-footer__legal">
+        <p>© 2026 Vision Essence, Inc.</p>
+        <p>High-Contrast Accessible Light Edition</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  /* Header: show the email used to log in (falls back to the sample address). */
+  (function () {
+    try {
+      var email = sessionStorage.getItem('veEmail');
+      var el = document.querySelector('.account-email');
+      if (email && el) el.textContent = email;
+    } catch (e) {}
+  })();
+
+  /* Search: the × button clears the field and appears only when there is text. */
+  (function () {
+    var input = document.getElementById('training-search');
+    var clear = document.querySelector('.field__clear');
+    function sync() { clear.hidden = !input.value; }
+    input.addEventListener('input', sync);
+    clear.addEventListener('click', function () { input.value = ''; sync(); input.focus(); });
+    sync();
+  })();
+
+  /* Filter chips: "All" is single-select and resets the rest; the other chips are multi-select.
+     When no other chip is selected, "All" turns back on. */
+  (function () {
+    var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+    var all = document.querySelector('[data-chip-all]');
+    var others = chips.filter(function (c) { return c !== all; });
+    function set(chip, on) { chip.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+    function isOn(chip) { return chip.getAttribute('aria-pressed') === 'true'; }
+    all.addEventListener('click', function () {
+      others.forEach(function (c) { set(c, false); });
+      set(all, true);
+    });
+    others.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        set(chip, !isOn(chip));
+        set(all, !others.some(isOn));
+      });
+    });
+  })();
+  /* Horizontal scrollers (filter chips, What's new): drag with the mouse; touch scrolls natively. */
+  (function () {
+    function dragScroll(el) {
+      var down = false, moved = false, startX = 0, startLeft = 0;
+      el.addEventListener('pointerdown', function (e) {
+        if (e.pointerType === 'touch' || e.button !== 0) return;
+        down = true; moved = false; startX = e.clientX; startLeft = el.scrollLeft;
+      });
+      window.addEventListener('pointermove', function (e) {
+        if (!down) return;
+        var dx = e.clientX - startX;
+        if (Math.abs(dx) > 4) { moved = true; el.classList.add('is-dragging'); }
+        if (moved) el.scrollLeft = startLeft - dx;
+      });
+      window.addEventListener('pointerup', function () {
+        if (!down) return;
+        down = false;
+        el.classList.remove('is-dragging');
+      });
+      /* a drag must not count as a click on a chip */
+      el.addEventListener('click', function (e) {
+        if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; }
+      }, true);
+    }
+    Array.prototype.forEach.call(document.querySelectorAll('.chips, .news-row'), dragScroll);
+  })();  </script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vision Essence app | Check your product</title>
+
+  <script src="js/app-mode.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/vendor/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-app-root>
+  <script>try { sessionStorage.removeItem('veEmail'); } catch (e) {}</script>
+
+  <main class="app-screen">
+    <div class="app-screen__top">
+      <header class="app-header">
+        <img class="app-header__logo" src="assets/img/logo.svg" width="113" height="44" alt="Vision Essence">
+        <p class="app-header__lang"><b>EN</b><span>/</span><span>FR</span></p>
+      </header>
+
+      <h1 class="app-title">Check your product</h1>
+      <p class="app-lead">Enter the lot number and expiry date printed on your bottle to see its details and test reports.</p>
+
+      <form class="app-form" action="check-result.html" method="get">
+        <div class="field">
+          <label class="field__label" for="lot-number">Lot number</label>
+          <div class="field__control">
+            <input class="field__input" id="lot-number" name="lot" type="text" placeholder="Example: 24A1234" autocomplete="off" required>
+          </div>
+        </div>
+        <div class="field">
+          <label class="field__label" for="expiry-date">Expiry date</label>
+          <div class="field__control field__control--date" data-monthpick>
+            <input class="field__input" id="expiry-date" name="expiry" type="text" inputmode="numeric" placeholder="MM / YYYY" autocomplete="off" maxlength="9" pattern="(0[1-9]|1[0-2]) / [0-9]{4}" title="Use MM / YYYY, for example 08 / 2027" required>
+            <button type="button" class="monthpick__btn" aria-label="Choose month and year" aria-haspopup="dialog" aria-expanded="false" hidden>
+              <img src="assets/icons/calendar.svg" width="24" height="24" alt="">
+            </button>
+            <div class="monthpick__panel" role="dialog" aria-label="Choose expiry month and year" hidden>
+              <div class="monthpick__head">
+                <button type="button" class="monthpick__nav monthpick__back" aria-label="Back to months" hidden>&lsaquo;</button>
+                <span class="monthpick__title" aria-live="polite">Select month</span>
+                <span class="monthpick__pager" hidden>
+                  <button type="button" class="monthpick__nav monthpick__prev" aria-label="Previous years">&lsaquo;</button>
+                  <button type="button" class="monthpick__nav monthpick__next" aria-label="Next years">&rsaquo;</button>
+                </span>
+              </div>
+              <div class="monthpick__grid"></div>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="link-inline" popovertarget="lot-help">Where do I find this?</button>
+        <button type="submit" class="btn-ve btn-ve--primary btn-ve--block">Check product</button>
+      </form>
+    </div>
+
+    <footer class="app-footer">
+      <div class="app-footer__rule"></div>
+      <p class="app-footer__title">Eye care professional?</p>
+      <p class="app-footer__text">Log in or request access to training resources.</p>
+      <div class="app-footer__actions">
+        <a class="btn-ve btn-ve--outline" href="login.html">Log in</a>
+        <a class="btn-ve btn-ve--outline" href="register.html">Request access</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Where to find lot number / expiry date -->
+  <div id="lot-help" class="modal" popover aria-labelledby="lot-help-title">
+    <div class="modal__head">
+      <h2 class="h-card" id="lot-help-title">Where to find your lot number and expiry date</h2>
+      <button type="button" class="modal__close" popovertarget="lot-help" popovertargetaction="hide" aria-label="Close">&times;</button>
+    </div>
+    <figure class="modal__figure">
+      <img src="assets/img/product-early-defence.png" width="360" height="360" alt="Vision Essence bottle with the lot number and expiry date area outlined in red">
+      <span class="modal__mark" aria-hidden="true"></span>
+    </figure>
+    <p>Look at the bottom of the bottle or the lower edge of the label. The lot number is a short code such as 24A1234, and the expiry date is printed as month and year.</p>
+  </div>
+
+<!-- month-picker:start -->
+  <script>
+  /* Expiry date field: type "MM / YYYY" (typed digits replace the placeholder letters)
+     or open the calendar icon: pick a month, the panel switches to years, pick a year. */
+  (function () {
+    var MASK = 'MM / YYYY';
+    var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    var now = new Date();
+    var thisYear = now.getFullYear();
+    var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+
+    document.querySelectorAll('[data-monthpick]').forEach(function (root) {
+      var input = root.querySelector('input');
+      var btn = root.querySelector('.monthpick__btn');
+      var panel = root.querySelector('.monthpick__panel');
+      var title = panel.querySelector('.monthpick__title');
+      var grid = panel.querySelector('.monthpick__grid');
+      var back = panel.querySelector('.monthpick__back');
+      var pager = panel.querySelector('.monthpick__pager');
+      var prev = panel.querySelector('.monthpick__prev');
+      var next = panel.querySelector('.monthpick__next');
+      var step = 'month', pickedMonth = 0, pageStart = thisYear;
+
+      btn.hidden = false;
+
+      /* placeholder letters stay visible and are replaced by the typed digits */
+      var mask = document.createElement('span');
+      var typed = document.createElement('span');
+      var rest = document.createElement('span');
+      mask.className = 'monthpick__mask';
+      mask.setAttribute('aria-hidden', 'true');
+      typed.className = 'monthpick__typed';
+      rest.className = 'monthpick__rest';
+      mask.appendChild(typed);
+      mask.appendChild(rest);
+      input.insertAdjacentElement('afterend', mask);
+      root.classList.add('has-mask');
+
+      function paint() {
+        typed.textContent = input.value;
+        rest.textContent = MASK.slice(input.value.length);
+      }
+
+      function validate() {
+        var s = selected();
+        input.setCustomValidity(s && s.year < thisYear ? 'The year can\u2019t be earlier than ' + thisYear + '.' : '');
+      }
+
+      function setValue(v) {
+        input.value = v;
+        paint();
+        validate();
+      }
+
+      input.addEventListener('input', function () {
+        var d = input.value.replace(/\D/g, '').slice(0, 6);
+        if (d.length === 1 && d > '1') d = '0' + d;
+        if (d.length >= 2) {
+          var m = parseInt(d.slice(0, 2), 10);
+          d = pad(m < 1 ? 1 : m > 12 ? 12 : m) + d.slice(2);
+        }
+        setValue(d.length > 2 ? d.slice(0, 2) + ' / ' + d.slice(2) : d);
+      });
+
+      function selected() {
+        var m = /^(\d{2}) \/ (\d{4})$/.exec(input.value);
+        return m ? { month: +m[1], year: +m[2] } : null;
+      }
+
+      function cell(label, pressed, current, disabled) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'monthpick__cell' + (current ? ' monthpick__cell--now' : '');
+        b.setAttribute('aria-pressed', pressed ? 'true' : 'false');
+        b.disabled = !!disabled;
+        b.textContent = label;
+        grid.appendChild(b);
+        return b;
+      }
+
+      function render() {
+        var sel = selected();
+        grid.textContent = '';
+        if (step === 'month') {
+          title.textContent = 'Select month';
+          back.hidden = true;
+          pager.hidden = true;
+          MONTHS.forEach(function (name, i) {
+            cell(name, sel && sel.month === i + 1, i === now.getMonth()).addEventListener('click', function () {
+              pickedMonth = i + 1;
+              step = 'year';
+              render();
+              focusCell();
+            });
+          });
+        } else {
+          title.textContent = 'Select year \u00b7 ' + MONTHS[pickedMonth - 1];
+          back.hidden = false;
+          pager.hidden = false;
+          prev.disabled = pageStart <= thisYear;      /* no years before the current one */
+          for (var y = pageStart; y < pageStart + 12; y++) {
+            (function (year) {
+              cell(String(year), sel && sel.year === year, year === thisYear, year < thisYear).addEventListener('click', function () {
+                setValue(pad(pickedMonth) + ' / ' + year);
+                close();
+                input.focus();
+              });
+            })(y);
+          }
+        }
+      }
+
+      function focusCell() {
+        var el = grid.querySelector('[aria-pressed="true"]') || grid.querySelector('.monthpick__cell--now:not(:disabled)') || grid.querySelector('.monthpick__cell:not(:disabled)');
+        if (el) el.focus();
+      }
+
+      function open() {
+        var sel = selected();
+        step = 'month';
+        pickedMonth = sel ? sel.month : 0;
+        pageStart = thisYear;
+        if (sel && sel.year >= thisYear) pageStart = thisYear + 12 * Math.floor((sel.year - thisYear) / 12);
+        render();
+        panel.hidden = false;
+        btn.setAttribute('aria-expanded', 'true');
+        focusCell();
+      }
+
+      function close() {
+        panel.hidden = true;
+        btn.setAttribute('aria-expanded', 'false');
+      }
+
+      btn.addEventListener('click', function () { panel.hidden ? open() : close(); });
+      back.addEventListener('click', function () { step = 'month'; render(); focusCell(); });
+      prev.addEventListener('click', function () { pageStart = Math.max(thisYear, pageStart - 12); render(); });
+      next.addEventListener('click', function () { pageStart += 12; render(); });
+      root.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !panel.hidden) { close(); btn.focus(); }
+      });
+      /* composedPath is read at dispatch time, so re-rendering the grid on click doesn't count as an outside click */
+      document.addEventListener('click', function (e) {
+        var path = e.composedPath ? e.composedPath() : [];
+        if (!panel.hidden && path.indexOf(root) === -1) close();
+      });
+
+      paint();
+      validate();
+    });
+  })();
+  </script>
+  <!-- month-picker:end -->
+</body>
+</html>
