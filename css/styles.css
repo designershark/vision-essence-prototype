@@ -1650,9 +1650,11 @@ html.is-app::-webkit-scrollbar { display: none; }
 .device__indicator span { width: 8.375rem; height: 0.3125rem; background: #000; border-radius: 0.1875rem; }
 
 @media (max-width: 480px) {
-  .phone-stage { padding: 0; }
-  .phone-stage__bar { display: none; }
-  .device { width: 100%; height: 100vh; padding: 0; border-radius: 0; box-shadow: none; }
+  /* On a real phone the app fills the screen; a slim bar keeps the way back to the website */
+  .phone-stage { justify-content: flex-start; gap: 0; padding: 0; }
+  .phone-stage__bar { width: 100%; height: 2.75rem; padding: 0 1rem; background: var(--ve-white); border-bottom: 1px solid var(--ve-line); }
+  .phone-stage__bar span { display: none; }
+  .device { width: 100%; height: calc(100vh - 2.75rem); height: calc(100dvh - 2.75rem); min-height: 0; padding: 0; border-radius: 0; box-shadow: none; }
   .device__screen { border-radius: 0; }
 }
 /* Store badges: row on tablet, column on desktop (kept after the base rules so it wins) */
@@ -1691,6 +1693,21 @@ html.is-app.has-bottom-nav body { padding-bottom: 5.75rem; }
   color: var(--ve-placeholder);
 }
 .bottom-nav__item[aria-current="page"] { color: var(--ve-ink); font-weight: 600; }
+button.bottom-nav__item { padding: 0; background: none; border: 0; font: inherit; font-size: 0.75rem; font-weight: 500; cursor: pointer; }
+.bottom-nav__profile[aria-expanded="true"] { color: var(--ve-ink); font-weight: 600; }
+.profile-menu {
+  position: fixed;
+  z-index: 60;
+  right: 0.75rem;
+  bottom: 5.75rem;
+  min-width: 10rem;
+  background: var(--ve-white);
+  border: 1px solid var(--ve-line);
+  box-shadow: 0 8px 24px rgba(3, 18, 35, 0.14);
+}
+.profile-menu[hidden] { display: none; }
+.profile-menu__item { display: block; width: 100%; padding: 0.75rem 1rem; font: inherit; font-weight: 500; text-align: left; cursor: pointer; background: none; border: 0; }
+.profile-menu__item:hover { background: var(--ve-sky); }
 .bottom-nav__icon {
   width: 1.5rem;
   height: 1.5rem;
