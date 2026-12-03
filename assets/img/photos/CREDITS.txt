@@ -1,0 +1,10 @@
+Photos: free to use under the Pexels License (https://www.pexels.com/license/), no attribution required.
+Source pages (pexels.com/photo/<id>/):
+topic-getting-started.jpg  5355851
+topic-genetics.jpg         4149040  (Gustavo Fring)
+topic-patients.jpg         7579831  (cottonbro studio)
+topic-reports.jpg          6010873  (Tima Miroshnichenko)
+topic-staff.jpg            6749698  (Antoni Shkraba)
+learn-nutrition.jpg        2751755
+learn-genetics.jpg         9243372
+learn-visit.jpg            6749742
