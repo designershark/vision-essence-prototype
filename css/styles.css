@@ -1706,6 +1706,13 @@ button.bottom-nav__item { padding: 0; background: none; border: 0; font: inherit
   box-shadow: 0 8px 24px rgba(3, 18, 35, 0.14);
 }
 .profile-menu[hidden] { display: none; }
+
+/* Prototype note on the home page (explains the hidden sections) */
+.demo-note { padding-bottom: 6rem; }   /* clears the floating Demo control */
+.demo-note__box { padding: 1.25rem 1.5rem; background: var(--ve-mist); border: 1px dashed var(--ve-line); }
+.demo-note__box p { max-width: 48rem; margin: 0; }
+.demo-note__box .demo-note__title { margin-bottom: 0.5rem; font-weight: 700; }
+.site-footer[hidden] { display: none; }
 .profile-menu__item { display: block; width: 100%; padding: 0.75rem 1rem; font: inherit; font-weight: 500; text-align: left; cursor: pointer; background: none; border: 0; }
 .profile-menu__item:hover { background: var(--ve-sky); }
 .bottom-nav__icon {

@@ -1,0 +1,5 @@
+﻿# Local-only helpers (not part of the published site)
+dev-server.js
+package.json
+*.bat
+.claude/

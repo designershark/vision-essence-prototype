@@ -285,6 +285,21 @@
       </div>
     </section>
 
+    <!-- Prototype note (remove this block together with the hidden sections when the full page is needed) -->
+    <aside class="ve-container demo-note" aria-label="About this prototype">
+      <div class="demo-note__box">
+        <p class="demo-note__title">This is only part of the home page</p>
+        <p>It is built to review the flows - checking a product, logging in as an eye care professional, training, and the mobile app - not the design or content of the rest of the site.</p>
+      </div>
+    </aside>
+
+    <!-- ===================================================================
+         HIDDEN FOR THE FLOW DEMO (zinc, benefits, testimonials, FAQ, next step, footer).
+         To show these sections again: delete the word  hidden  from the next line
+         (leave  <div class="demo-hidden">  as it is) - or delete the whole wrapper.
+         =================================================================== -->
+    <div class="demo-hidden" hidden>
+
     <!-- ===================================================================
          Zinc advisory
          =================================================================== -->
@@ -499,12 +514,15 @@
       </div>
     </section>
 
+    </div><!-- /.demo-hidden -->
+
   </main>
 
   <!-- ===================================================================
        Footer
        =================================================================== -->
-  <footer class="site-footer">
+  <!-- Footer is hidden for the flow demo: delete the word  hidden  from the next tag to show it again -->
+  <footer class="site-footer" hidden>
     <div class="ve-container">
       <div class="row site-footer__cols">
         <div class="col-12 col-md-6 col-xl-3">
